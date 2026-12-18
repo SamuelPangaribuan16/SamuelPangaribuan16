@@ -15,6 +15,10 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="4" />
 
+<br/>
+
+<img src="assets/terminal.svg" alt="terminal" width="820" />
+
 </div>
 
 ## 🖥️ &nbsp;`$ neofetch`
@@ -96,29 +100,11 @@ Kubernetes (learning) ██████░░░░░░░░░░░░░�
 
 ## 🗺️ &nbsp;Homelab Topology
 
-```mermaid
-flowchart LR
-    NET([🌍 Internet]) --> CF[☁️ Cloudflare<br/>DNS + Proxy]
-    CF --> FW{{🔥 Router / Firewall}}
-    FW --> VPN[🔐 WireGuard VPN]
-    FW --> SW[🔀 Managed Switch<br/>VLAN]
-    SW --> SRV[🖥️ Server<br/>Proxmox / Linux]
-    SRV --> D1[🐳 Docker<br/>Apps]
-    SRV --> D2[📈 Grafana<br/>Prometheus]
-    SRV --> D3[🗄️ Database<br/>& Backup]
-    SW --> LAN[💻 LAN Clients]
+<div align="center">
 
-    style NET fill:#0f2027,stroke:#00e5a0,color:#fff
-    style CF fill:#f38020,stroke:#fff,color:#fff
-    style FW fill:#e95420,stroke:#fff,color:#fff
-    style VPN fill:#88171a,stroke:#fff,color:#fff
-    style SW fill:#203a43,stroke:#00e5a0,color:#fff
-    style SRV fill:#2c5364,stroke:#00e5a0,color:#fff
-    style D1 fill:#2496ed,stroke:#fff,color:#fff
-    style D2 fill:#f46800,stroke:#fff,color:#fff
-    style D3 fill:#4eaa25,stroke:#fff,color:#fff
-    style LAN fill:#203a43,stroke:#00e5a0,color:#fff
-```
+<img src="assets/network.svg" alt="network topology" width="820" />
+
+</div>
 
 <br/>
 

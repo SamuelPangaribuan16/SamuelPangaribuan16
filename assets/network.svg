@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="JetBrains Mono, Consolas, monospace" font-size="13">
+  <style>
+    .link { stroke: #00e5a0; stroke-width: 2; stroke-dasharray: 6 6; fill: none; animation: flow 1.2s linear infinite; opacity: .7; }
+    @keyframes flow { to { stroke-dashoffset: -12; } }
+    .node { fill: #203a43; stroke: #00e5a0; stroke-width: 2; }
+    .t { fill: #e6edf3; text-anchor: middle; }
+    .s { fill: #8b949e; text-anchor: middle; font-size: 11px; }
+    .pulse { animation: pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 50% { transform: scale(1.08); } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/><stop offset="1" stop-color="#0b1418"/>
+    </linearGradient>
+    <path id="p1" d="M80,150 L220,150 L360,150 L500,150"/>
+    <path id="p2" d="M500,150 L640,70"/>
+    <path id="p3" d="M500,150 L640,150"/>
+    <path id="p4" d="M500,150 L640,230"/>
+  </defs>
+  <rect width="820" height="300" rx="12" fill="url(#bg)" stroke="#00e5a0" stroke-opacity="0.4"/>
+
+  <!-- links -->
+  <path class="link" d="M80,150 L220,150"/>
+  <path class="link" d="M220,150 L360,150"/>
+  <path class="link" d="M360,150 L500,150"/>
+  <path class="link" d="M500,150 L640,70"/>
+  <path class="link" d="M500,150 L640,150"/>
+  <path class="link" d="M500,150 L640,230"/>
+
+  <!-- nodes -->
+  <g><circle class="node pulse" cx="80" cy="150" r="30"/><text class="t" x="80" y="156" font-size="22">🌍</text><text class="t" x="80" y="200">Internet</text></g>
+  <g><circle class="node pulse" cx="220" cy="150" r="30"/><text class="t" x="220" y="156" font-size="22">☁️</text><text class="t" x="220" y="200">Cloudflare</text><text class="s" x="220" y="216">DNS + Proxy</text></g>
+  <g><circle class="node pulse" cx="360" cy="150" r="30"/><text class="t" x="360" y="156" font-size="22">🔥</text><text class="t" x="360" y="200">Firewall</text><text class="s" x="360" y="216">Router + VPN</text></g>
+  <g><circle class="node pulse" cx="500" cy="150" r="30"/><text class="t" x="500" y="156" font-size="22">🔀</text><text class="t" x="500" y="200">Switch</text><text class="s" x="500" y="216">VLAN</text></g>
+  <g><circle class="node" cx="640" cy="70" r="26"/><text class="t" x="640" y="77" font-size="20">🐳</text><text class="t" x="720" y="75" text-anchor="start" style="text-anchor:start">Docker apps</text></g>
+  <g><circle class="node" cx="640" cy="150" r="26"/><text class="t" x="640" y="157" font-size="20">📈</text><text class="t" x="720" y="155" style="text-anchor:start">Monitoring</text></g>
+  <g><circle class="node" cx="640" cy="230" r="26"/><text class="t" x="640" y="237" font-size="20">🗄️</text><text class="t" x="720" y="235" style="text-anchor:start">Backup</text></g>
+
+  <!-- packets -->
+  <circle r="5" fill="#ffffff"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="5" fill="#00e5a0"><animateMotion dur="3s" begin="1s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+  <circle r="4" fill="#58a6ff"><animateMotion dur="1.2s" begin="3s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+  <circle r="4" fill="#f0b429"><animateMotion dur="1.2s" begin="3.4s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+  <circle r="4" fill="#3fb950"><animateMotion dur="1.2s" begin="3.8s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+
+  <text class="s" x="410" y="280" style="text-anchor:middle">● live packet flow</text>
+</svg>
