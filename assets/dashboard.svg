@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470" font-family="JetBrains Mono, Consolas, monospace" font-size="12">
+  <style>
+    .card { fill: #111c22; stroke: #00e5a0; stroke-opacity: .35; }
+    .h { fill: #8b949e; font-size: 11px; letter-spacing: 1px; }
+    .v { fill: #e6edf3; font-size: 24px; font-weight: 700; }
+    .g { fill: #00e5a0; } .y { fill: #f0b429; } .b { fill: #58a6ff; } .r { fill: #ff5f56; }
+    .t { fill: #e6edf3; } .d { fill: #8b949e; }
+    .dot { animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .25; } }
+    .scan { animation: scan 4s linear infinite; }
+    @keyframes scan { from { transform: translateX(0); } to { transform: translateX(300px); } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/><stop offset="1" stop-color="#0b1418"/>
+    </linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00e5a0" stop-opacity=".45"/><stop offset="1" stop-color="#00e5a0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="gclip"><rect x="30" y="170" width="480" height="130"/></clipPath>
+  </defs>
+
+  <rect width="820" height="470" rx="12" fill="url(#bg)" stroke="#00e5a0" stroke-opacity=".4"/>
+
+  <!-- header -->
+  <text x="24" y="30" class="g" font-size="15" font-weight="700">▣ NOC DASHBOARD</text>
+  <text x="170" y="30" class="d">homelab-core · demo data</text>
+  <circle class="dot g" cx="740" cy="26" r="5"/>
+  <text x="752" y="30" class="g">LIVE</text>
+
+  <!-- stat cards -->
+  <g>
+    <rect class="card" x="20" y="48" width="185" height="76" rx="8"/>
+    <text class="h" x="34" y="70">UPTIME</text><text class="v g" x="34" y="102">99.98%</text>
+    <rect class="card" x="217" y="48" width="185" height="76" rx="8"/>
+    <text class="h" x="231" y="70">LATENCY</text><text class="v b" x="231" y="102">9.8 ms</text>
+    <rect class="card" x="414" y="48" width="185" height="76" rx="8"/>
+    <text class="h" x="428" y="70">THROUGHPUT</text><text class="v y" x="428" y="102">
+      <animate attributeName="opacity" values="1;.6;1" dur="2s" repeatCount="indefinite"/>940 Mbps</text>
+    <rect class="card" x="611" y="48" width="189" height="76" rx="8"/>
+    <text class="h" x="625" y="70">VPN PEERS</text><text class="v g" x="625" y="102">12 online</text>
+  </g>
+
+  <!-- bandwidth graph -->
+  <rect class="card" x="20" y="138" width="500" height="178" rx="8"/>
+  <text class="h" x="34" y="160">BANDWIDTH · LAST 60 MIN</text>
+  <text class="d" x="440" y="160">▍in  <tspan class="b">▍out</tspan></text>
+  <g stroke="#ffffff" stroke-opacity=".07">
+    <line x1="30" y1="200" x2="510" y2="200"/><line x1="30" y1="240" x2="510" y2="240"/><line x1="30" y1="280" x2="510" y2="280"/>
+  </g>
+  <g clip-path="url(#gclip)">
+    <path fill="url(#area)" stroke="none">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M30,300 L30,250 L90,230 L150,255 L210,215 L270,240 L330,200 L390,225 L450,195 L510,215 L510,300 Z;
+                M30,300 L30,235 L90,255 L150,225 L210,245 L270,205 L330,235 L390,200 L450,230 L510,205 L510,300 Z;
+                M30,300 L30,250 L90,230 L150,255 L210,215 L270,240 L330,200 L390,225 L450,195 L510,215 L510,300 Z"/>
+    </path>
+    <path fill="none" stroke="#00e5a0" stroke-width="2.5" stroke-linejoin="round">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M30,250 L90,230 L150,255 L210,215 L270,240 L330,200 L390,225 L450,195 L510,215;
+                M30,235 L90,255 L150,225 L210,245 L270,205 L330,235 L390,200 L450,230 L510,205;
+                M30,250 L90,230 L150,255 L210,215 L270,240 L330,200 L390,225 L450,195 L510,215"/>
+    </path>
+    <path fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="5 4" stroke-linejoin="round">
+      <animate attributeName="d" dur="5s" repeatCount="indefinite"
+        values="M30,280 L90,270 L150,285 L210,265 L270,280 L330,260 L390,275 L450,262 L510,272;
+                M30,272 L90,284 L150,268 L210,282 L270,264 L330,278 L390,262 L450,280 L510,266;
+                M30,280 L90,270 L150,285 L210,265 L270,280 L330,260 L390,275 L450,262 L510,272"/>
+    </path>
+    <rect class="scan" x="30" y="170" width="2" height="130" fill="#00e5a0" opacity=".5"/>
+  </g>
+
+  <!-- resource bars -->
+  <rect class="card" x="532" y="138" width="268" height="178" rx="8"/>
+  <text class="h" x="546" y="160">SERVER RESOURCES</text>
+  <g>
+    <text class="t" x="546" y="188">CPU</text>
+    <rect x="592" y="178" width="150" height="10" rx="5" fill="#ffffff" fill-opacity=".08"/>
+    <rect x="592" y="178" width="60" height="10" rx="5" class="g"><animate attributeName="width" values="55;95;70;55" dur="5s" repeatCount="indefinite"/></rect>
+    <text class="d" x="752" y="188">~40%</text>
+
+    <text class="t" x="546" y="222">RAM</text>
+    <rect x="592" y="212" width="150" height="10" rx="5" fill="#ffffff" fill-opacity=".08"/>
+    <rect x="592" y="212" width="90" height="10" rx="5" class="b"><animate attributeName="width" values="88;96;90;88" dur="7s" repeatCount="indefinite"/></rect>
+    <text class="d" x="752" y="222">~60%</text>
+
+    <text class="t" x="546" y="256">DISK</text>
+    <rect x="592" y="246" width="150" height="10" rx="5" fill="#ffffff" fill-opacity=".08"/>
+    <rect x="592" y="246" width="68" height="10" rx="5" class="y"/>
+    <text class="d" x="752" y="256">~45%</text>
+
+    <text class="t" x="546" y="290">TEMP</text>
+    <rect x="592" y="280" width="150" height="10" rx="5" fill="#ffffff" fill-opacity=".08"/>
+    <rect x="592" y="280" width="52" height="10" rx="5" class="g"><animate attributeName="width" values="50;58;52;50" dur="6s" repeatCount="indefinite"/></rect>
+    <text class="d" x="752" y="290">~48°C</text>
+  </g>
+
+  <!-- services -->
+  <rect class="card" x="20" y="330" width="390" height="125" rx="8"/>
+  <text class="h" x="34" y="352">SERVICES</text>
+  <g>
+    <circle class="dot g" cx="40" cy="374" r="4"/><text class="t" x="52" y="378">nginx</text><text class="g" x="150" y="378">UP</text>
+    <circle class="dot g" cx="40" cy="396" r="4"/><text class="t" x="52" y="400">docker</text><text class="g" x="150" y="400">UP</text>
+    <circle class="dot g" cx="40" cy="418" r="4"/><text class="t" x="52" y="422">wireguard</text><text class="g" x="150" y="422">UP</text>
+    <circle class="dot g" cx="40" cy="440" r="4"/><text class="t" x="52" y="444">grafana</text><text class="g" x="150" y="444">UP</text>
+
+    <circle class="dot g" cx="220" cy="374" r="4"/><text class="t" x="232" y="378">prometheus</text><text class="g" x="352" y="378">UP</text>
+    <circle class="dot g" cx="220" cy="396" r="4"/><text class="t" x="232" y="400">ssh</text><text class="g" x="352" y="400">UP</text>
+    <circle class="dot y" cx="220" cy="418" r="4"/><text class="t" x="232" y="422">backup job</text><text class="y" x="352" y="422">RUN</text>
+    <circle class="dot g" cx="220" cy="440" r="4"/><text class="t" x="232" y="444">fail2ban</text><text class="g" x="352" y="444">UP</text>
+  </g>
+
+  <!-- vlan / ports -->
+  <rect class="card" x="422" y="330" width="378" height="125" rx="8"/>
+  <text class="h" x="436" y="352">VLAN · FIREWALL</text>
+  <g>
+    <text class="b" x="436" y="376">VLAN 10</text><text class="t" x="510" y="376">Servers</text><text class="d" x="620" y="376">10.10.10.0/24</text>
+    <text class="b" x="436" y="398">VLAN 20</text><text class="t" x="510" y="398">Clients</text><text class="d" x="620" y="398">10.10.20.0/24</text>
+    <text class="b" x="436" y="420">VLAN 30</text><text class="t" x="510" y="420">IoT</text><text class="d" x="620" y="420">10.10.30.0/24</text>
+    <text class="r" x="436" y="442">BLOCKED</text><text class="t" x="510" y="442">brute-force attempts today:</text>
+    <text class="r" x="752" y="442" font-weight="700">
+      <animate attributeName="opacity" values="1;.5;1" dur="2.5s" repeatCount="indefinite"/>1,284</text>
+  </g>
+</svg>

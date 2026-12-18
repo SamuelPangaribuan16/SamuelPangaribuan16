@@ -98,6 +98,18 @@ Kubernetes (learning) ██████░░░░░░░░░░░░░�
 
 <br/>
 
+## 📡 &nbsp;Network Operations Center
+
+<div align="center">
+
+<img src="assets/dashboard.svg" alt="NOC dashboard" width="820" />
+
+<sub>⚠️ Data pada dashboard ini adalah demo visual, bukan metrik server sungguhan.</sub>
+
+</div>
+
+<br/>
+
 ## 🗺️ &nbsp;Homelab Topology
 
 <div align="center">
