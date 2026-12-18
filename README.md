@@ -1,39 +1,64 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Samuel%20Pangaribuan&fontSize=52&fontColor=00E5A0&animation=twinkling&fontAlignY=40&desc=SysAdmin%20%E2%80%A2%20Network%20Engineer%20%E2%80%A2%20Web%20Dev&descAlignY=62&descSize=20&descColor=ffffff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=12,20,24&height=280&section=header&text=Samuel%20Pangaribuan&fontSize=54&fontColor=00E5A0&animation=fadeIn&fontAlignY=42&desc=%5B%20SysAdmin%20%5D%20%5B%20Network%20Engineer%20%5D%20%5B%20Web%20Dev%20%5D&descAlignY=66&descSize=20&descColor=ffffff" width="100%" />
 
 <a href="https://github.com/SamuelPangaribuan16">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=900&color=00E5A0&center=true&vCenter=true&width=700&height=50&lines=%24+ssh+root%40production-server;%24+systemctl+status+everything+%E2%9C%85;%24+docker+compose+up+-d+%F0%9F%90%B3;%24+ping+-c+4+8.8.8.8+%F0%9F%8C%90;%24+tail+-f+%2Fvar%2Flog%2Fsyslog+%F0%9F%91%80;Automate+everything.+Monitor+everything." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=900&color=00E5A0&center=true&vCenter=true&width=720&height=50&lines=%24+ssh+root%40production-server;%24+systemctl+status+everything+%E2%9C%85;%24+docker+compose+up+-d+%F0%9F%90%B3;%24+ping+-c+4+8.8.8.8+%F0%9F%8C%90;%24+tail+-f+%2Fvar%2Flog%2Fsyslog+%F0%9F%91%80;Automate+everything.+Monitor+everything." alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=SamuelPangaribuan16&color=00e5a0&style=for-the-badge&label=VISITORS)
+![Visitors](https://komarev.com/ghpvc/?username=SamuelPangaribuan16&color=00e5a0&style=for-the-badge&label=VISITORS)
 ![Followers](https://img.shields.io/github/followers/SamuelPangaribuan16?style=for-the-badge&color=00e5a0&logo=github&logoColor=white)
-![Repos](https://img.shields.io/github/search/SamuelPangaribuan16/SamuelPangaribuan16/user?style=for-the-badge&color=00e5a0&label=GitHub)
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-00e5a0?style=for-the-badge&logo=statuspage&logoColor=white)
+![Uptime](https://img.shields.io/badge/UPTIME-99.9%25-00e5a0?style=for-the-badge&logo=uptimekuma&logoColor=white)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="4" />
 
 </div>
 
-<br/>
+## 🖥️ &nbsp;`$ neofetch`
 
-## 🖥️ &nbsp;`$ whoami`
+<table>
+<tr>
+<td width="50%" valign="middle">
+
+```text
+        .-/+oossssoo+/-.
+    `:+ssssssssssssssssss+:`
+  -+ssssssssssssssssssyyssss+-
+ /ssssssssssshdmmNNmmyNMMMMhssss/
+ +ssssssssshmydMMMMMMMNddddyssssssss+
+/sssssssshNMMMyhhyyyyhmNMMMNhssssssss/
+.ssssssssdMMMNhsssssssssshNMMMdssssssss.
++sssshhhyNMMNyssssssssssssyNMMMysssssss+
+ossyNMMMNyMMhsssssssssssssshmmmhssssssso
++sssshhhyNMMNyssssssssssssyNMMMysssssss+
+ /ssssssssshNMMMyhhyyyyhdNMMMNhssssssss/
+  -+sssssssssdmydMMMMMMMMddddyssssssss+-
+```
+
+</td>
+<td width="50%" valign="middle">
 
 ```yaml
-name:        Samuel Pangaribuan
-role:        System Administrator & Network Engineer
-location:    Indonesia 🇮🇩
-focus:
-  - Linux servers & self-hosted services
-  - Networking, routing, VPN & firewall
-  - Containers & automation
-  - Web apps for managing infrastructure
-learning:
-  - Kubernetes
-  - Infrastructure as Code (Ansible / Terraform)
-  - Network automation
-motto:       "Automate everything. Monitor everything. Never deploy on Friday."
+samuel@homelab
+──────────────────────────
+OS:        Linux (Ubuntu/Debian)
+Role:      SysAdmin & Network Engineer
+Shell:     bash + zsh
+Editor:    vim / VS Code
+Network:   VLAN · VPN · Firewall
+Containers: Docker
+Monitoring: Grafana + Prometheus
+Location:  Indonesia 🇮🇩
+Uptime:    always 🟢
+Motto:     Never deploy on Friday
 ```
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -41,44 +66,35 @@ motto:       "Automate everything. Monitor everything. Never deploy on Friday."
 
 <div align="center">
 
-### 🐧 System & Servers
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,bash,nginx,docker,git,githubactions,ansible,grafana,prometheus,cloudflare,python,js,html,css&perline=8&theme=dark" />
 
-### 🐳 Containers & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+<br/><br/>
 
-### 🌐 Networking
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white)
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
-### 📈 Monitoring
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-
-### 💻 Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
 </div>
+
+### 📶 Skill Meter
+
+```text
+Linux Administration  ████████████████░░░░  80%
+Networking            ███████████████░░░░░  75%
+Docker / Containers   ██████████████░░░░░░  70%
+Shell Scripting       █████████████░░░░░░░  65%
+Web Development       ████████████░░░░░░░░  60%
+Monitoring            ███████████░░░░░░░░░  55%
+Kubernetes (learning) ██████░░░░░░░░░░░░░░  30%
+```
+
+> Angka di atas hanya contoh, silakan sesuaikan dengan kemampuan sebenarnya.
 
 <br/>
 
 ## 🗺️ &nbsp;Homelab Topology
-
-> Diagram contoh arsitektur yang saya kelola. Edit sesuai setup aslimu.
 
 ```mermaid
 flowchart LR
@@ -91,6 +107,17 @@ flowchart LR
     SRV --> D2[📈 Grafana<br/>Prometheus]
     SRV --> D3[🗄️ Database<br/>& Backup]
     SW --> LAN[💻 LAN Clients]
+
+    style NET fill:#0f2027,stroke:#00e5a0,color:#fff
+    style CF fill:#f38020,stroke:#fff,color:#fff
+    style FW fill:#e95420,stroke:#fff,color:#fff
+    style VPN fill:#88171a,stroke:#fff,color:#fff
+    style SW fill:#203a43,stroke:#00e5a0,color:#fff
+    style SRV fill:#2c5364,stroke:#00e5a0,color:#fff
+    style D1 fill:#2496ed,stroke:#fff,color:#fff
+    style D2 fill:#f46800,stroke:#fff,color:#fff
+    style D3 fill:#4eaa25,stroke:#fff,color:#fff
+    style LAN fill:#203a43,stroke:#00e5a0,color:#fff
 ```
 
 <br/>
@@ -100,9 +127,11 @@ flowchart LR
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=SamuelPangaribuan16&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelPangaribuan16&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelPangaribuan16&layout=donut-vertical&theme=tokyonight&hide_border=true" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SamuelPangaribuan16&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=SamuelPangaribuan16&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=SamuelPangaribuan16&theme=react-dark&hide_border=true&area=true&color=00e5a0&line=00e5a0&point=ffffff" width="100%" />
 
@@ -110,11 +139,18 @@ flowchart LR
 
 <br/>
 
-## 🏗️ &nbsp;Projects
+## 🏗️ &nbsp;Featured Project
 
-| | Project | Deskripsi |
+<div align="center">
+
+<a href="https://github.com/SamuelPangaribuan16/inventra">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SamuelPangaribuan16&repo=inventra&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+| | Fokus | Deskripsi |
 |:-:|---|---|
-| 🧾 | **[inventra](https://github.com/SamuelPangaribuan16?tab=repositories)** | Aplikasi web manajemen inventaris |
 | 🏠 | **Homelab** | Layanan self-hosted dengan Docker + reverse proxy |
 | 🔐 | **VPN & Network** | Tunnel site-to-site, segmentasi VLAN, aturan firewall |
 | 📈 | **Monitoring** | Dashboard uptime & metrik server |
@@ -132,9 +168,11 @@ flowchart LR
 </details>
 
 <details>
-<summary>🎯 <b>Target belajar</b></summary>
+<summary>🎯 <b>Roadmap belajar</b></summary>
 <br/>
 
+- [x] Linux server & Docker
+- [x] Dasar routing, VLAN, VPN
 - [ ] Sertifikasi jaringan (mis. CCNA)
 - [ ] Sertifikasi Linux (mis. RHCSA / LPIC)
 - [ ] Kubernetes & Infrastructure as Code
@@ -142,27 +180,33 @@ flowchart LR
 
 </details>
 
+<details>
+<summary>🧰 <b>Cheat sheet favorit</b></summary>
 <br/>
-
-## 🧰 &nbsp;Cheat Sheet Favorit
 
 ```bash
-# Cek port yang terbuka
-ss -tulpn
-
-# Lihat log service secara live
-journalctl -u nginx -f
-
-# Trace jalur jaringan
-mtr -rw 1.1.1.1
-
-# Lihat container yang berjalan
-docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"
+ss -tulpn                       # port yang terbuka
+journalctl -u nginx -f          # log service live
+mtr -rw 1.1.1.1                 # trace jalur jaringan
+tcpdump -i eth0 port 53         # sniff traffic DNS
+docker ps --format "table {{.Names}}\t{{.Status}}"
 ```
+
+</details>
 
 <br/>
 
-## 📫 &nbsp;Contact
+## 💬 &nbsp;Quote of the Day
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+
+</div>
+
+<br/>
+
+## 📫 &nbsp;Let's Connect
 
 <div align="center">
 
@@ -171,8 +215,10 @@ docker ps --format "table {{.Names}}\t{{.Status}}\t{{.Ports}}"
 
 <br/>
 
-*"It's not DNS. There's no way it's DNS. It was DNS."* 😅
+```text
+$ echo "It's not DNS. There's no way it's DNS. It was DNS."
+```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" />
 
 </div>
