@@ -94,8 +94,6 @@ Monitoring            ███████████░░░░░░░░�
 Kubernetes (learning) ██████░░░░░░░░░░░░░░  30%
 ```
 
-> Angka di atas hanya contoh, silakan sesuaikan dengan kemampuan sebenarnya.
-
 <br/>
 
 ## 📡 &nbsp;Network Operations Center
@@ -209,7 +207,6 @@ docker ps --format "table {{.Names}}\t{{.Status}}"
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamuelPangaribuan16)
-<!-- Tambahkan LinkedIn / Email / Telegram milikmu di sini -->
 
 <br/>
 
